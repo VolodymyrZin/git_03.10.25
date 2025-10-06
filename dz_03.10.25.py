@@ -178,7 +178,7 @@ def total_price(price, discount):
     Function creates total price from given price and discount from given price
     :param price:
     :param discount:
-    :return:
+    :return::
     """
 
     return round(price - ((price * discount) / 100), 2)
